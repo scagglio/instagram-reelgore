@@ -2901,6 +2901,37 @@
         "justwatch": "https://www.themoviedb.org/movie/27130-i-walked-with-a-zombie/watch?locale=US"
       },
       "poster": "/uoyBR8XNxPQRojujtczfG1qJezY.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        39891
+      ],
+      "titles": [
+        "The Devil Rides Out"
+      ],
+      "person_id": null,
+      "headline": "Satanists, a Pentacle, and a Long Night",
+      "media_id": "17981417252932734",
+      "permalink": "https://www.instagram.com/p/DgUS6tIm5ZT/",
+      "reel": {
+        "media_id": "17977032357180431",
+        "permalink": "https://www.instagram.com/reel/DgUTC1OBOTa/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1811025284357331",
+        "reel_id": "1623017929018124"
+      },
+      "story": {
+        "instagram": "18115026500246153",
+        "facebook": "1443072407619630"
+      },
+      "instagram_skipped": null,
+      "watch": null,
+      "poster": "/p1AWO8PIMfT6XGHV8uaa8erencj.jpg"
     }
   ]
 }
