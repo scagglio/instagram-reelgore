@@ -2932,6 +2932,70 @@
       "instagram_skipped": null,
       "watch": null,
       "poster": "/p1AWO8PIMfT6XGHV8uaa8erencj.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        1056380
+      ],
+      "titles": [
+        "The Coffee Table"
+      ],
+      "person_id": null,
+      "headline": "The Coffee Table: 3 Years Ago Today",
+      "media_id": "18113347210897379",
+      "permalink": "https://www.instagram.com/p/DgW98tsjO6X/",
+      "reel": {
+        "media_id": "18498197884128286",
+        "permalink": "https://www.instagram.com/reel/DgW9_WGTiMR/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1812245094235350",
+        "reel_id": "1495404729319953"
+      },
+      "story": {
+        "instagram": "18114540887231444",
+        "facebook": "1048531864943042"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Coffee Table",
+        "year": "2023",
+        "stream": [
+          {
+            "name": "Brew",
+            "logo": "/mwGw3KrIZxnACdeojp2a5cO41hi.png",
+            "url": null
+          },
+          {
+            "name": "Shudder",
+            "logo": "/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png",
+            "url": null
+          },
+          {
+            "name": "Darkroom",
+            "logo": "/naf5wQA91UCj0OetKOEYZgWZLqe.png",
+            "url": null
+          },
+          {
+            "name": "Midnight Pulp",
+            "logo": "/c1dWUx3AwvoZ13meOTQSDEBonZD.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Brew",
+          "Google Play Movies"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/1056380-la-mesita-del-comedor/watch?locale=US"
+      },
+      "poster": "/r8S7cc676EfgfUDVQKPrqRlbRFz.jpg"
     }
   ]
 }
