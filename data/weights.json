@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "window_days": 28,
   "weights": {
     "upcoming": 1.0,
-    "classic": 2.0,
+    "classic": 1.58,
     "anniversary": 0.5
   },
   "stats": {
@@ -13,14 +13,14 @@
       "avg_reach": 0
     },
     "classic": {
-      "posts": 6,
-      "avg_score": 27.7,
-      "avg_reach": 102
+      "posts": 12,
+      "avg_score": 25.9,
+      "avg_reach": 84
     },
     "anniversary": {
-      "posts": 6,
+      "posts": 7,
       "avg_score": 0.0,
-      "avg_reach": 48
+      "avg_reach": 43
     }
   }
 }
