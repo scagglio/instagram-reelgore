@@ -2996,6 +2996,47 @@
         "justwatch": "https://www.themoviedb.org/movie/1056380-la-mesita-del-comedor/watch?locale=US"
       },
       "poster": "/r8S7cc676EfgfUDVQKPrqRlbRFz.jpg"
+    },
+    {
+      "date": "2026-12-01",
+      "trigger": "schedule",
+      "kind": "upcoming_roundup",
+      "movie_ids": [
+        1739731,
+        1421903,
+        1520592,
+        1268053,
+        1425859,
+        1297467
+      ],
+      "titles": [
+        "Hello, Parasites!",
+        "Werwulf",
+        "River",
+        "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+        "Remain",
+        "The Exorcist: Martyrs"
+      ],
+      "person_id": null,
+      "headline": "COMING TO HAUNT YOU",
+      "media_id": "18045319652838624",
+      "permalink": "https://www.instagram.com/p/DgZ55i9jrMV/",
+      "reel": {
+        "media_id": "18132618154872935",
+        "permalink": "https://www.instagram.com/reel/DgZ58U4B6C_/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1813615484098311",
+        "reel_id": "1862400015427455"
+      },
+      "story": {
+        "instagram": "18049893833827943",
+        "facebook": "29650981414534757"
+      },
+      "instagram_skipped": null,
+      "watch": null,
+      "poster": "/55VYOyVIhhKGSPf0rU4WJlfJYr.jpg"
     }
   ]
 }
