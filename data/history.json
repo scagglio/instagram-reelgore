@@ -3037,6 +3037,54 @@
       "instagram_skipped": null,
       "watch": null,
       "poster": "/55VYOyVIhhKGSPf0rU4WJlfJYr.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        14282
+      ],
+      "titles": [
+        "Ninja Scroll"
+      ],
+      "person_id": null,
+      "headline": "Ninja Scroll: Anime Carnage Done Right",
+      "media_id": "17959918968326779",
+      "permalink": "https://www.instagram.com/p/DgdK8Afo9zz/",
+      "reel": {
+        "media_id": "18053148068828648",
+        "permalink": "https://www.instagram.com/reel/DgdLDeLuIs7/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1815219993937860",
+        "reel_id": "1225992949999882"
+      },
+      "story": {
+        "instagram": "17924060373244798",
+        "facebook": "989615310498077"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Ninja Scroll",
+        "year": "1993",
+        "stream": [
+          {
+            "name": "Hidive",
+            "logo": "/63UDiSB2rJAEUaxUXTNZbGNnjRm.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Fandango At Home"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/14282-shou-bing-wei-ren-feng-tie/watch?locale=US"
+      },
+      "poster": "/qzZEnaXwv4wss2QalEo4Uf9BAwh.jpg"
     }
   ]
 }
