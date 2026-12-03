@@ -3085,6 +3085,70 @@
         "justwatch": "https://www.themoviedb.org/movie/14282-shou-bing-wei-ren-feng-tie/watch?locale=US"
       },
       "poster": "/qzZEnaXwv4wss2QalEo4Uf9BAwh.jpg"
+    },
+    {
+      "date": "2026-12-03",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        664574
+      ],
+      "titles": [
+        "Silent Night"
+      ],
+      "person_id": null,
+      "headline": "Silent Night: 5 Years Ago Today",
+      "media_id": "17966712414255095",
+      "permalink": "https://www.instagram.com/p/DggKhBrDQqC/",
+      "reel": {
+        "media_id": "18476648608185621",
+        "permalink": "https://www.instagram.com/reel/DggKuOtBvnS/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1816595563800303",
+        "reel_id": "2572274176593209"
+      },
+      "story": {
+        "instagram": "18319940548304501",
+        "facebook": "1055738690409026"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Silent Night",
+        "year": "2021",
+        "stream": [
+          {
+            "name": "Philo",
+            "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "url": null
+          },
+          {
+            "name": "AMC Plus",
+            "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+            "url": null
+          },
+          {
+            "name": "AMC+",
+            "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/664574-silent-night/watch?locale=US"
+      },
+      "poster": "/bfUO1SBTfgcK77em3lOuRFY2uLc.jpg"
     }
   ]
 }
