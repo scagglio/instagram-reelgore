@@ -3149,6 +3149,55 @@
         "justwatch": "https://www.themoviedb.org/movie/664574-silent-night/watch?locale=US"
       },
       "poster": "/bfUO1SBTfgcK77em3lOuRFY2uLc.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        970450
+      ],
+      "titles": [
+        "Werewolves"
+      ],
+      "person_id": null,
+      "headline": "Werewolves Turns 2 Years Old Today",
+      "media_id": "18119977198830925",
+      "permalink": "https://www.instagram.com/p/Dghm8BODV7i/",
+      "reel": {
+        "media_id": "18112888418214678",
+        "permalink": "https://www.instagram.com/reel/DghnGe-BQHl/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1817268180399708",
+        "reel_id": "2970155380027965"
+      },
+      "story": {
+        "instagram": "18128045072282544",
+        "facebook": "1195690819804427"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Werewolves",
+        "year": "2024",
+        "stream": [
+          {
+            "name": "Hulu",
+            "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/970450-werewolves/watch?locale=US"
+      },
+      "poster": "/otXBlMPbFBRs6o2Xt6KX59Qw6dL.jpg"
     }
   ]
 }
