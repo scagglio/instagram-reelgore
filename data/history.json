@@ -3240,6 +3240,49 @@
         "justwatch": "https://www.themoviedb.org/movie/1208808-turno-nocturno/watch?locale=US"
       },
       "poster": "/jnX2JQIbYwCLhHenhQFBFw6fozR.jpg"
+    },
+    {
+      "date": "2026-12-06",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        9552
+      ],
+      "titles": [
+        "The Exorcist"
+      ],
+      "person_id": null,
+      "headline": "FROM THE CRYPT: The Exorcist",
+      "media_id": "17970591348232824",
+      "permalink": "https://www.instagram.com/p/DgmVDx7HXl4/",
+      "reel": {
+        "media_id": "18125330594054508",
+        "permalink": "https://www.instagram.com/reel/DgmVKCSOUVw/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1819697090156817",
+        "reel_id": "2486638071743308"
+      },
+      "story": {
+        "instagram": "18001039671016929",
+        "facebook": "1949092649806561"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Exorcist",
+        "year": "1973",
+        "stream": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/9552-the-exorcist/watch?locale=US"
+      },
+      "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg"
     }
   ]
 }
