@@ -3283,6 +3283,58 @@
         "justwatch": "https://www.themoviedb.org/movie/9552-the-exorcist/watch?locale=US"
       },
       "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        9538
+      ],
+      "titles": [
+        "Scanners"
+      ],
+      "person_id": null,
+      "headline": "Scanners: The Head-Popping Body Horror Classic",
+      "media_id": "18193355437410809",
+      "permalink": "https://www.instagram.com/p/Dgo-P8fGks1/",
+      "reel": {
+        "media_id": "18171406180490968",
+        "permalink": "https://www.instagram.com/reel/Dgo-WxSMRNT/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1821071210019405",
+        "reel_id": "1211313101572487"
+      },
+      "story": {
+        "instagram": "18448159924199906",
+        "facebook": "1687334523130125"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Scanners",
+        "year": "1981",
+        "stream": [
+          {
+            "name": "Criterion Channel",
+            "logo": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+            "url": null
+          },
+          {
+            "name": "HBO Max",
+            "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Apple TV Store",
+          "Fandango At Home"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/9538-scanners/watch?locale=US"
+      },
+      "poster": "/VTqLdveNXxGsIAZL5I4RliTTt7.jpg"
     }
   ]
 }
