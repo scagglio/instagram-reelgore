@@ -3335,6 +3335,70 @@
         "justwatch": "https://www.themoviedb.org/movie/9538-scanners/watch?locale=US"
       },
       "poster": "/VTqLdveNXxGsIAZL5I4RliTTt7.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        25103
+      ],
+      "titles": [
+        "Night of the Demon"
+      ],
+      "person_id": null,
+      "headline": "Folk Horror's Cursed Ancestor Still Bites",
+      "media_id": "18125612330071867",
+      "permalink": "https://www.instagram.com/p/Dgri53joYIs/",
+      "reel": {
+        "media_id": "18070075061619545",
+        "permalink": "https://www.instagram.com/reel/DgrjAZqNQYI/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1822367346556458",
+        "reel_id": "1037068782779652"
+      },
+      "story": {
+        "instagram": "18014752595775803",
+        "facebook": "1559471709354463"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Night of the Demon",
+        "year": "1957",
+        "stream": [
+          {
+            "name": "Philo",
+            "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "url": null
+          },
+          {
+            "name": "Fandor",
+            "logo": "/vR0RxwoqbM0ZP10LR3uT6rpuamc.png",
+            "url": null
+          },
+          {
+            "name": "Night Flight Plus",
+            "logo": "/acUxuVlP96MVPbUdxdGu0pUHTht.png",
+            "url": null
+          },
+          {
+            "name": "Screambox",
+            "logo": "/zRn4rBGPYDeZvTeZEBySDdqHzS8.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/25103-night-of-the-demon/watch?locale=US"
+      },
+      "poster": "/uy3wfu0fXi72R5AypMmV22wS1UN.jpg"
     }
   ]
 }
