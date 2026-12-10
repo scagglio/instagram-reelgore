@@ -3456,6 +3456,55 @@
         "justwatch": "https://www.themoviedb.org/movie/397981-beyond-the-gates/watch?locale=US"
       },
       "poster": "/44PPliIILbsM6IedGw3o6ipC17q.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        9730
+      ],
+      "titles": [
+        "Friday the 13th: The Final Chapter"
+      ],
+      "person_id": null,
+      "headline": "The Final Chapter Still Slashes",
+      "media_id": "18121268362824778",
+      "permalink": "https://www.instagram.com/p/DgxBxlljJiw/",
+      "reel": {
+        "media_id": "18033961535919136",
+        "permalink": "https://www.instagram.com/reel/DgxB1W6K1lv/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1825191199607406",
+        "reel_id": "2452004345626526"
+      },
+      "story": {
+        "instagram": "18233645434334563",
+        "facebook": "1754456479346395"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Friday the 13th: The Final Chapter",
+        "year": "1984",
+        "stream": [
+          {
+            "name": "YouTube Free",
+            "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/9730-friday-the-13th-the-final-chapter/watch?locale=US"
+      },
+      "poster": "/1J7zudfR3VLPwAf9lK5YPfSu0n6.jpg"
     }
   ]
 }
