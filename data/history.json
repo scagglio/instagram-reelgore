@@ -3505,6 +3505,70 @@
         "justwatch": "https://www.themoviedb.org/movie/9730-friday-the-13th-the-final-chapter/watch?locale=US"
       },
       "poster": "/1J7zudfR3VLPwAf9lK5YPfSu0n6.jpg"
+    },
+    {
+      "date": "2026-12-11",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        12702
+      ],
+      "titles": [
+        "Critters 3"
+      ],
+      "person_id": null,
+      "headline": "Critters 3 Turns 35 Years Old Today",
+      "media_id": "17909716314353303",
+      "permalink": "https://www.instagram.com/p/Dgzru1UDGws/",
+      "reel": {
+        "media_id": "18141836875631490",
+        "permalink": "https://www.instagram.com/reel/Dgzr3BRtYts/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1826468932812966",
+        "reel_id": "1616807807149937"
+      },
+      "story": {
+        "instagram": "18158846563527185",
+        "facebook": "1064847213306734"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Critters 3",
+        "year": "1991",
+        "stream": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+            "url": null
+          },
+          {
+            "name": "YouTube Free",
+            "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png",
+            "url": null
+          },
+          {
+            "name": "Plex",
+            "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/12702-critters-3/watch?locale=US"
+      },
+      "poster": "/frjklbq23pRgBjhekEq6drQkrZm.jpg"
     }
   ]
 }
