@@ -3569,6 +3569,49 @@
         "justwatch": "https://www.themoviedb.org/movie/12702-critters-3/watch?locale=US"
       },
       "poster": "/frjklbq23pRgBjhekEq6drQkrZm.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        12476
+      ],
+      "titles": [
+        "The Hidden"
+      ],
+      "person_id": null,
+      "headline": "Good Citizens Gone Very, Very Bad",
+      "media_id": "17926164612542322",
+      "permalink": "https://www.instagram.com/p/Dg2SnLojBjk/",
+      "reel": {
+        "media_id": "18046282190650673",
+        "permalink": "https://www.instagram.com/reel/Dg2SvPUz6Xw/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1827725549353971",
+        "reel_id": "1845441146746702"
+      },
+      "story": {
+        "instagram": "17987953962124018",
+        "facebook": "2684937125305037"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Hidden",
+        "year": "1987",
+        "stream": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/12476-the-hidden/watch?locale=US"
+      },
+      "poster": "/pCoFtULUIebq13EU9glcZjfdC1a.jpg"
     }
   ]
 }
