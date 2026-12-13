@@ -3612,6 +3612,70 @@
         "justwatch": "https://www.themoviedb.org/movie/12476-the-hidden/watch?locale=US"
       },
       "poster": "/pCoFtULUIebq13EU9glcZjfdC1a.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        29095
+      ],
+      "titles": [
+        "Waxwork"
+      ],
+      "person_id": null,
+      "headline": "FROM THE CRYPT: Waxwork (1988)",
+      "media_id": "18127829189017845",
+      "permalink": "https://www.instagram.com/p/Dg4ngfzDGrK/",
+      "reel": {
+        "media_id": "18143489509769969",
+        "permalink": "https://www.instagram.com/reel/Dg4nnRjT8Qf/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1828853912574468",
+        "reel_id": "1493120686284554"
+      },
+      "story": {
+        "instagram": "18083772134396107",
+        "facebook": "2780446492350048"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Waxwork",
+        "year": "1988",
+        "stream": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "url": null
+          },
+          {
+            "name": "Plex",
+            "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "url": null
+          },
+          {
+            "name": "Amazon Prime Video Free",
+            "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+            "url": null
+          },
+          {
+            "name": "Tubi TV",
+            "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/29095-waxwork/watch?locale=US"
+      },
+      "poster": "/48RXt1Zu8iNL0mgCojydmqBsjsC.jpg"
     }
   ]
 }
