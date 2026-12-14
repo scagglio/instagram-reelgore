@@ -3676,6 +3676,50 @@
         "justwatch": "https://www.themoviedb.org/movie/29095-waxwork/watch?locale=US"
       },
       "poster": "/48RXt1Zu8iNL0mgCojydmqBsjsC.jpg"
+    },
+    {
+      "date": "2026-12-14",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        18352
+      ],
+      "titles": [
+        "The Cremator"
+      ],
+      "person_id": null,
+      "headline": "The Cremator: Horror With Gallows Humor",
+      "media_id": "18100655213482330",
+      "permalink": "https://www.instagram.com/p/Dg7RBhGDfJL/",
+      "reel": {
+        "media_id": "18113721251637953",
+        "permalink": "https://www.instagram.com/reel/Dg7RH7UhuYk/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1830100859116440",
+        "reel_id": "2321462665363805"
+      },
+      "story": {
+        "instagram": "18425685385080439",
+        "facebook": "2265430140709991"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Cremator",
+        "year": "1969",
+        "stream": [
+          {
+            "name": "Criterion Channel",
+            "logo": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+            "url": null
+          }
+        ],
+        "rent": [],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/18352-spalovac-mrtvol/watch?locale=US"
+      },
+      "poster": "/9or2Jzw9HOE4gp9niwXBkZdpTVx.jpg"
     }
   ]
 }
