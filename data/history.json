@@ -3720,6 +3720,65 @@
         "justwatch": "https://www.themoviedb.org/movie/18352-spalovac-mrtvol/watch?locale=US"
       },
       "poster": "/9or2Jzw9HOE4gp9niwXBkZdpTVx.jpg"
+    },
+    {
+      "date": "2026-12-15",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        10730
+      ],
+      "titles": [
+        "King Kong"
+      ],
+      "person_id": null,
+      "headline": "50 Years Ago Today: Kong Climbed Again",
+      "media_id": "18091515695310807",
+      "permalink": "https://www.instagram.com/p/Dg-fSIDjvG3/",
+      "reel": {
+        "media_id": "18046793090837791",
+        "permalink": "https://www.instagram.com/reel/Dg-faHCCLT8/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1831729295620263",
+        "reel_id": "1141219952014916"
+      },
+      "story": {
+        "instagram": "18363668674218602",
+        "facebook": "2302363740312836"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "King Kong",
+        "year": "1976",
+        "stream": [
+          {
+            "name": "Kanopy",
+            "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+            "url": null
+          },
+          {
+            "name": "YouTube Free",
+            "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/10730-king-kong/watch?locale=US"
+      },
+      "poster": "/paYKhEwUaxKA05vmOfU7FlleTln.jpg"
     }
   ]
 }
