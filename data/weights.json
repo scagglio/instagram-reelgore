@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "window_days": 28,
   "weights": {
     "upcoming": 1.0,
-    "classic": 1.67,
-    "anniversary": 0.5
+    "classic": 1.14,
+    "anniversary": 0.83
   },
   "stats": {
     "upcoming": {
       "posts": 1,
       "avg_score": 0.0,
-      "avg_reach": 26
+      "avg_reach": 27
     },
     "classic": {
-      "posts": 15,
-      "avg_score": 33.5,
-      "avg_reach": 83
+      "posts": 18,
+      "avg_score": 24.1,
+      "avg_reach": 66
     },
     "anniversary": {
-      "posts": 10,
-      "avg_score": 1.9,
+      "posts": 9,
+      "avg_score": 17.7,
       "avg_reach": 44
     }
   }
