@@ -3779,6 +3779,55 @@
         "justwatch": "https://www.themoviedb.org/movie/10730-king-kong/watch?locale=US"
       },
       "poster": "/paYKhEwUaxKA05vmOfU7FlleTln.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        9426
+      ],
+      "titles": [
+        "The Fly"
+      ],
+      "person_id": null,
+      "headline": "FROM THE CRYPT: The Fly (1986)",
+      "media_id": "18134832278481904",
+      "permalink": "https://www.instagram.com/p/DhAXPeMFyOO/",
+      "reel": {
+        "media_id": "17960582490321639",
+        "permalink": "https://www.instagram.com/reel/DhAXSHDOA-z/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1832600525533140",
+        "reel_id": "1742054974112006"
+      },
+      "story": {
+        "instagram": "17880427656586228",
+        "facebook": "1501457165296839"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Fly",
+        "year": "1986",
+        "stream": [
+          {
+            "name": "Disney Plus",
+            "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/9426-the-fly/watch?locale=US"
+      },
+      "poster": "/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg"
     }
   ]
 }
