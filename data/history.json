@@ -3828,6 +3828,62 @@
         "justwatch": "https://www.themoviedb.org/movie/9426-the-fly/watch?locale=US"
       },
       "poster": "/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        30689
+      ],
+      "titles": [
+        "Four Flies on Grey Velvet"
+      ],
+      "person_id": null,
+      "headline": "55 Years Ago: Four Flies Started Buzzing",
+      "media_id": "18121902416041994",
+      "permalink": "https://www.instagram.com/p/DhCr0XSFDOi/",
+      "reel": {
+        "media_id": "18444148774194501",
+        "permalink": "https://www.instagram.com/reel/DhCr7ALP825/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1833742828752243",
+        "reel_id": "2216942542281436"
+      },
+      "story": {
+        "instagram": "17930418891205308",
+        "facebook": "1953576662292681"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Four Flies on Grey Velvet",
+        "year": "1971",
+        "stream": [
+          {
+            "name": "FlixFling",
+            "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "url": null
+          },
+          {
+            "name": "Plex",
+            "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "url": null
+          },
+          {
+            "name": "Mometu",
+            "logo": "/zrzvU8SGxItb3xFCX7WpyHzo4k7.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "FlixFling"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/30689-4-mosche-di-velluto-grigio/watch?locale=US"
+      },
+      "poster": "/dLwvOsuZ2pklMZQOGMWe6O2i7Gw.jpg"
     }
   ]
 }
