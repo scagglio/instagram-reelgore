@@ -3884,6 +3884,49 @@
         "justwatch": "https://www.themoviedb.org/movie/30689-4-mosche-di-velluto-grigio/watch?locale=US"
       },
       "poster": "/dLwvOsuZ2pklMZQOGMWe6O2i7Gw.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        24634
+      ],
+      "titles": [
+        "Ghost Story"
+      ],
+      "person_id": null,
+      "headline": "Ghost Story Turns 45 Years Old Today",
+      "media_id": "18088964234354128",
+      "permalink": "https://www.instagram.com/p/DhFNB_KnkmN/",
+      "reel": {
+        "media_id": "17933313936185688",
+        "permalink": "https://www.instagram.com/reel/DhFNEbtPDB6/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1834901481969711",
+        "reel_id": "1891603535593046"
+      },
+      "story": {
+        "instagram": "18178063501461085",
+        "facebook": "29405192762457238"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Ghost Story",
+        "year": "1981",
+        "stream": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/24634-ghost-story/watch?locale=US"
+      },
+      "poster": "/awnN2k2726xqzqsmd3YcSe6lSj0.jpg"
     }
   ]
 }
