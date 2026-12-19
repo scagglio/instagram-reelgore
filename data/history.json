@@ -3927,6 +3927,60 @@
         "justwatch": "https://www.themoviedb.org/movie/24634-ghost-story/watch?locale=US"
       },
       "poster": "/awnN2k2726xqzqsmd3YcSe6lSj0.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        10776
+      ],
+      "titles": [
+        "Little Shop of Horrors"
+      ],
+      "person_id": null,
+      "headline": "Little Shop of Horrors: 40 Years Ago Today",
+      "media_id": "18002788590052583",
+      "permalink": "https://www.instagram.com/p/DhHv_PUnzZn/",
+      "reel": {
+        "media_id": "18123512501327178",
+        "permalink": "https://www.instagram.com/reel/DhHwB7UyJ23/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1836066335186559",
+        "reel_id": "1648075526531304"
+      },
+      "story": {
+        "instagram": "18228576268342380",
+        "facebook": "1452932373675817"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Little Shop of Horrors",
+        "year": "1986",
+        "stream": [
+          {
+            "name": "HBO Max",
+            "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/10776-little-shop-of-horrors/watch?locale=US"
+      },
+      "poster": "/iKkbN17OmFosaW6asCNZTTsyvpu.jpg"
     }
   ]
 }
