@@ -4087,6 +4087,67 @@
         "justwatch": "https://www.themoviedb.org/movie/397243-the-autopsy-of-jane-doe/watch?locale=US"
       },
       "poster": "/6K0wjP8kPCiPYy9PtXBGuypyt5I.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        9696
+      ],
+      "titles": [
+        "Ichi the Killer"
+      ],
+      "person_id": null,
+      "headline": "25 Years of Ichi the Killer",
+      "media_id": "17960090658032303",
+      "permalink": "https://www.instagram.com/p/DhPcgWGD47q/",
+      "reel": {
+        "media_id": "18180363730461040",
+        "permalink": "https://www.instagram.com/reel/DhPcnpNhJNm/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1839434744849718",
+        "reel_id": "1562305905754087"
+      },
+      "story": {
+        "instagram": "17955665547054045",
+        "facebook": "1178936671294730"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Ichi the Killer",
+        "year": "2001",
+        "stream": [
+          {
+            "name": "Fandor",
+            "logo": "/vR0RxwoqbM0ZP10LR3uT6rpuamc.png",
+            "url": null
+          },
+          {
+            "name": "MUBI",
+            "logo": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+            "url": null
+          },
+          {
+            "name": "Screambox",
+            "logo": "/vIuIxYABXpSedmm3amXrNChpBb4.png",
+            "url": null
+          },
+          {
+            "name": "Hi-YAH",
+            "logo": "/VSkdYiq9YA34Oaucl2Ga0dBL11.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Apple TV Store"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/9696-sha-shi-wu-1/watch?locale=US"
+      },
+      "poster": "/k8j4YLZlda98dqp9ErymKzjYowG.jpg"
     }
   ]
 }
