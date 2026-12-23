@@ -4148,6 +4148,70 @@
         "justwatch": "https://www.themoviedb.org/movie/9696-sha-shi-wu-1/watch?locale=US"
       },
       "poster": "/k8j4YLZlda98dqp9ErymKzjYowG.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        11033
+      ],
+      "titles": [
+        "Dressed to Kill"
+      ],
+      "person_id": null,
+      "headline": "Murder Never Looked This Stylish",
+      "media_id": "18087358121349622",
+      "permalink": "https://www.instagram.com/p/DhSJQBsjZeH/",
+      "reel": {
+        "media_id": "18064187918563992",
+        "permalink": "https://www.instagram.com/reel/DhSJSgXBwvf/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1840657814727411",
+        "reel_id": "1563211092303739"
+      },
+      "story": {
+        "instagram": "18198432511412481",
+        "facebook": "1469411838178665"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Dressed to Kill",
+        "year": "1980",
+        "stream": [
+          {
+            "name": "fuboTV",
+            "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "url": null
+          },
+          {
+            "name": "MGM+",
+            "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+            "url": null
+          },
+          {
+            "name": "Philo",
+            "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "url": null
+          },
+          {
+            "name": "MGM Plus",
+            "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/11033-dressed-to-kill/watch?locale=US"
+      },
+      "poster": "/oy1m5dd44foNrxV8U9l6Walx82V.jpg"
     }
   ]
 }
