@@ -4212,6 +4212,70 @@
         "justwatch": "https://www.themoviedb.org/movie/11033-dressed-to-kill/watch?locale=US"
       },
       "poster": "/oy1m5dd44foNrxV8U9l6Walx82V.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        48197
+      ],
+      "titles": [
+        "The Town That Dreaded Sundown"
+      ],
+      "person_id": null,
+      "headline": "50 Years Ago, Sundown Got Deadly",
+      "media_id": "18076631075539938",
+      "permalink": "https://www.instagram.com/p/DhUhdoWiUl5/",
+      "reel": {
+        "media_id": "18118275806147666",
+        "permalink": "https://www.instagram.com/reel/DhUhkheBn2G/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1841816664611526",
+        "reel_id": "3040112309677789"
+      },
+      "story": {
+        "instagram": "17909195727608148",
+        "facebook": "2088790895158297"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Town That Dreaded Sundown",
+        "year": "1976",
+        "stream": [
+          {
+            "name": "fuboTV",
+            "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "url": null
+          },
+          {
+            "name": "MGM+",
+            "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+            "url": null
+          },
+          {
+            "name": "Philo",
+            "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "url": null
+          },
+          {
+            "name": "MGM Plus",
+            "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/48197-the-town-that-dreaded-sundown/watch?locale=US"
+      },
+      "poster": "/sI6kUePh4S3T1rDozPR0Etg7E8X.jpg"
     }
   ]
 }
