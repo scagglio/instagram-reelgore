@@ -4276,6 +4276,69 @@
         "justwatch": "https://www.themoviedb.org/movie/48197-the-town-that-dreaded-sundown/watch?locale=US"
       },
       "poster": "/sI6kUePh4S3T1rDozPR0Etg7E8X.jpg"
+    },
+    {
+      "date": "2026-12-25",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        30062
+      ],
+      "titles": [
+        "Eaten Alive"
+      ],
+      "person_id": null,
+      "headline": "50 Years Ago, Check-In Turned Deadly",
+      "media_id": "18202145149401509",
+      "permalink": "https://www.instagram.com/p/DhXUmipD96S/",
+      "reel": {
+        "media_id": "18119492657335654",
+        "permalink": "https://www.instagram.com/reel/DhXUtktKIRx/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1843122827814243",
+        "reel_id": "1539640684981801"
+      },
+      "story": {
+        "instagram": "18033693950931267",
+        "facebook": "1070225769454366"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Eaten Alive",
+        "year": "1976",
+        "stream": [
+          {
+            "name": "Night Flight Plus",
+            "logo": "/acUxuVlP96MVPbUdxdGu0pUHTht.png",
+            "url": null
+          },
+          {
+            "name": "Eternal Family",
+            "logo": "/2IHcGZUPqxy4HhWWN57AGEIKcCW.png",
+            "url": null
+          },
+          {
+            "name": "Bloodstream",
+            "logo": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+            "url": null
+          },
+          {
+            "name": "Fandango at Home Free",
+            "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/30062-eaten-alive/watch?locale=US"
+      },
+      "poster": "/9pQk8hRRCNfvFEjlOuyUWFsXryS.jpg"
     }
   ]
 }
