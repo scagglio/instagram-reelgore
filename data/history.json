@@ -4339,6 +4339,70 @@
         "justwatch": "https://www.themoviedb.org/movie/30062-eaten-alive/watch?locale=US"
       },
       "poster": "/9pQk8hRRCNfvFEjlOuyUWFsXryS.jpg"
+    },
+    {
+      "date": "2026-12-26",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        27431
+      ],
+      "titles": [
+        "The Cat o' Nine Tails"
+      ],
+      "person_id": null,
+      "headline": "Nine Tails. One Deadly Secret.",
+      "media_id": "18109079855566847",
+      "permalink": "https://www.instagram.com/p/DhZ3UmzDynO/",
+      "reel": {
+        "media_id": "17982320394152041",
+        "permalink": "https://www.instagram.com/reel/DhZ3WxoIvIU/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1844247227701803",
+        "reel_id": "2270528050554631"
+      },
+      "story": {
+        "instagram": "18143731972677413",
+        "facebook": "1860059908635193"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "The Cat o' Nine Tails",
+        "year": "1971",
+        "stream": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "url": null
+          },
+          {
+            "name": "JustWatch TV Plus",
+            "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png",
+            "url": null
+          },
+          {
+            "name": "Criterion Channel",
+            "logo": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+            "url": null
+          },
+          {
+            "name": "Fandor",
+            "logo": "/vR0RxwoqbM0ZP10LR3uT6rpuamc.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/27431-il-gatto-a-nove-code/watch?locale=US"
+      },
+      "poster": "/vVfylUKX9Lz3Idpu0J3ds7vGXoF.jpg"
     }
   ]
 }
