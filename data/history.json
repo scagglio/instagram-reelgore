@@ -4403,6 +4403,65 @@
         "justwatch": "https://www.themoviedb.org/movie/27431-il-gatto-a-nove-code/watch?locale=US"
       },
       "poster": "/vVfylUKX9Lz3Idpu0J3ds7vGXoF.jpg"
+    },
+    {
+      "date": "2026-12-27",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        1063879
+      ],
+      "titles": [
+        "Infested"
+      ],
+      "person_id": null,
+      "headline": "3 Years Ago Today, Spiders Moved In",
+      "media_id": "18156568453547120",
+      "permalink": "https://www.instagram.com/p/Dhcb9RyD-Wf/",
+      "reel": {
+        "media_id": "18093930422277524",
+        "permalink": "https://www.instagram.com/reel/Dhcb_qjhkVH/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1845369820922877",
+        "reel_id": "1693118145635844"
+      },
+      "story": {
+        "instagram": "18138467035817047",
+        "facebook": "1236289419070601"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Infested",
+        "year": "2023",
+        "stream": [
+          {
+            "name": "Philo",
+            "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "url": null
+          },
+          {
+            "name": "AMC+",
+            "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+            "url": null
+          },
+          {
+            "name": "Shudder",
+            "logo": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/1063879-vermines/watch?locale=US"
+      },
+      "poster": "/dY98PkUAbIGUUg0FhXEcOkbzHIZ.jpg"
     }
   ]
 }
