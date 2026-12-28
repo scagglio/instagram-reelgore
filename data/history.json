@@ -4462,6 +4462,70 @@
         "justwatch": "https://www.themoviedb.org/movie/1063879-vermines/watch?locale=US"
       },
       "poster": "/dY98PkUAbIGUUg0FhXEcOkbzHIZ.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        845783
+      ],
+      "titles": [
+        "Baghead"
+      ],
+      "person_id": null,
+      "headline": "3 Years Ago, Baghead Opened Up",
+      "media_id": "18081212915468351",
+      "permalink": "https://www.instagram.com/p/Dhe34mzjoAK/",
+      "reel": {
+        "media_id": "17997224891908061",
+        "permalink": "https://www.instagram.com/reel/Dhe37AWsM6U/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1846533474139845",
+        "reel_id": "1170515965793088"
+      },
+      "story": {
+        "instagram": "18133574056997588",
+        "facebook": "1923735875640304"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Baghead",
+        "year": "2023",
+        "stream": [
+          {
+            "name": "Philo",
+            "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
+            "url": null
+          },
+          {
+            "name": "AMC+",
+            "logo": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png",
+            "url": null
+          },
+          {
+            "name": "Shudder",
+            "logo": "/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/845783-baghead/watch?locale=US"
+      },
+      "poster": "/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg"
     }
   ]
 }
