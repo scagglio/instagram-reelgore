@@ -4526,6 +4526,60 @@
         "justwatch": "https://www.themoviedb.org/movie/845783-baghead/watch?locale=US"
       },
       "poster": "/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg"
+    },
+    {
+      "date": "2026-12-29",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        10225
+      ],
+      "titles": [
+        "Jason Lives - Friday the 13th Part VI"
+      ],
+      "person_id": null,
+      "headline": "Tommy, put down the shovel.",
+      "media_id": "18155123128601062",
+      "permalink": "https://www.instagram.com/p/DhhgwBGJa4V/",
+      "reel": {
+        "media_id": "18106929581410235",
+        "permalink": "https://www.instagram.com/reel/Dhhg29gRtwM/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1847700780689781",
+        "reel_id": "1655385715877086"
+      },
+      "story": {
+        "instagram": "18154944892566421",
+        "facebook": "1159253793566476"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Jason Lives - Friday the 13th Part VI",
+        "year": "1986",
+        "stream": [
+          {
+            "name": "Paramount+",
+            "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
+            "url": null
+          },
+          {
+            "name": "YouTube Free",
+            "logo": "/bgJgtAcu1GZDvqUZq58xXXz2DCW.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/10225-jason-lives-friday-the-13th-part-vi/watch?locale=US"
+      },
+      "poster": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg"
     }
   ]
 }
