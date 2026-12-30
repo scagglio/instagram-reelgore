@@ -4580,6 +4580,70 @@
         "justwatch": "https://www.themoviedb.org/movie/10225-jason-lives-friday-the-13th-part-vi/watch?locale=US"
       },
       "poster": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        331392
+      ],
+      "titles": [
+        "Eloise"
+      ],
+      "person_id": null,
+      "headline": "10 Years Ago: Eloise Unlocked Its Doors",
+      "media_id": "18129049871077322",
+      "permalink": "https://www.instagram.com/p/DhkAvaXIBhD/",
+      "reel": {
+        "media_id": "17972950677251883",
+        "permalink": "https://www.instagram.com/reel/DhkAxnmPWJl/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1848823847244141",
+        "reel_id": "1766901428197461"
+      },
+      "story": {
+        "instagram": "18122200427468542",
+        "facebook": "1185070827818735"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Eloise",
+        "year": "2016",
+        "stream": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+            "url": null
+          },
+          {
+            "name": "Peacock Premium",
+            "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
+            "url": null
+          },
+          {
+            "name": "Peacock Premium Plus",
+            "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png",
+            "url": null
+          },
+          {
+            "name": "Hoopla",
+            "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/331392-eloise/watch?locale=US"
+      },
+      "poster": "/7hXgwxOhaLwmyAE67Ky6ZOjyTdL.jpg"
     }
   ]
 }
