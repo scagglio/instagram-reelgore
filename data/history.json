@@ -4644,6 +4644,70 @@
         "justwatch": "https://www.themoviedb.org/movie/331392-eloise/watch?locale=US"
       },
       "poster": "/7hXgwxOhaLwmyAE67Ky6ZOjyTdL.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "trigger": "schedule",
+      "kind": "anniversary",
+      "movie_ids": [
+        17994
+      ],
+      "titles": [
+        "Witchboard"
+      ],
+      "person_id": null,
+      "headline": "40 Years Ago, The Board Answered",
+      "media_id": "18114455441255676",
+      "permalink": "https://www.instagram.com/p/DhmlDA3Go72/",
+      "reel": {
+        "media_id": "18653164243054749",
+        "permalink": "https://www.instagram.com/reel/DhmlFZcMIgv/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1849996733793519",
+        "reel_id": "1060224103112451"
+      },
+      "story": {
+        "instagram": "18679473415038380",
+        "facebook": "3657979847697616"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Witchboard",
+        "year": "1986",
+        "stream": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+            "url": null
+          },
+          {
+            "name": "AMC+",
+            "logo": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png",
+            "url": null
+          },
+          {
+            "name": "Shudder",
+            "logo": "/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
+            "url": null
+          },
+          {
+            "name": "Night Flight Plus",
+            "logo": "/mGXUqpxgLt2Ikk0N43y24tbAiNJ.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/17994-witchboard/watch?locale=US"
+      },
+      "poster": "/d5lDHBzEgBkgAarXpUl56u2vM8c.jpg"
     }
   ]
 }
