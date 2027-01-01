@@ -4708,6 +4708,53 @@
         "justwatch": "https://www.themoviedb.org/movie/17994-witchboard/watch?locale=US"
       },
       "poster": "/d5lDHBzEgBkgAarXpUl56u2vM8c.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "trigger": "schedule",
+      "kind": "classic",
+      "movie_ids": [
+        18256
+      ],
+      "titles": [
+        "Castle Freak"
+      ],
+      "person_id": null,
+      "headline": "Your New Inheritance Bites Back",
+      "media_id": "18141302989739532",
+      "permalink": "https://www.instagram.com/p/DhpNlqUDaRG/",
+      "reel": {
+        "media_id": "18080895650792141",
+        "permalink": "https://www.instagram.com/reel/DhpNsPYB-28/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1851491416977384",
+        "reel_id": "1211342604666901"
+      },
+      "story": {
+        "instagram": "17934022620473219",
+        "facebook": "1397775702419892"
+      },
+      "instagram_skipped": null,
+      "watch": {
+        "title": "Castle Freak",
+        "year": "1996",
+        "stream": [
+          {
+            "name": "Tubi TV",
+            "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
+            "url": null
+          }
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store"
+        ],
+        "own": [],
+        "justwatch": "https://www.themoviedb.org/movie/18256-castle-freak/watch?locale=US"
+      },
+      "poster": "/rZv3aUkNngyZeiCgAjOEF5n0tve.jpg"
     }
   ]
 }
