@@ -4755,6 +4755,47 @@
         "justwatch": "https://www.themoviedb.org/movie/18256-castle-freak/watch?locale=US"
       },
       "poster": "/rZv3aUkNngyZeiCgAjOEF5n0tve.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "trigger": "schedule",
+      "kind": "upcoming_roundup",
+      "movie_ids": [
+        1214368,
+        1520592,
+        1627840,
+        1321883,
+        1268053,
+        1297467
+      ],
+      "titles": [
+        "Golmaal 5",
+        "River",
+        "Red Zone: Dead City",
+        "In a Violent Nature: Part 2",
+        "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+        "The Exorcist: Martyrs"
+      ],
+      "person_id": null,
+      "headline": "Coming to Haunt You",
+      "media_id": "18106705169390320",
+      "permalink": "https://www.instagram.com/p/Dhrtv4JjzdV/",
+      "reel": {
+        "media_id": "17994244832877699",
+        "permalink": "https://www.instagram.com/reel/Dhrt-CGo22V/",
+        "audio": null
+      },
+      "facebook": {
+        "post_id": "143228379052099_1852661376860388",
+        "reel_id": "1930341477971288"
+      },
+      "story": {
+        "instagram": "18085458425392624",
+        "facebook": "1217923347659935"
+      },
+      "instagram_skipped": null,
+      "watch": null,
+      "poster": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg"
     }
   ]
 }
